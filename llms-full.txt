@@ -44,6 +44,9 @@ Plain-text version of https://industrialspringmanufacturer.com/ for AI assistant
 - [Torsion spring design example](https://industrialspringmanufacturer.com/torsion-spring-design-example.html): worked calculation of rate, torque, stress and rod size, with calculator
 - [Trampoline spring size chart](https://industrialspringmanufacturer.com/trampoline-spring-size-chart.html): typical spring length and count by trampoline size, how to measure
 - [Hooke's law problems with solutions](https://industrialspringmanufacturer.com/hookes-law-problems-with-solutions.html): 10 solved numericals on spring constant, series, parallel, energy, work, time period
+- [Trampoline spring count: round and rectangular](https://industrialspringmanufacturer.com/trampoline-spring-count-round-and-rectangular.html): spring count by trampoline size (round 10-16 ft, rectangle 8x12 to 10x17 ft), how the count is decided, estimator
+- [Trampoline spring puller tool guide](https://industrialspringmanufacturer.com/trampoline-spring-puller-tool-guide.html): types of spring tool, how to choose and use one safely
+- [Die spring size chart ISO 10243](https://industrialspringmanufacturer.com/die-spring-size-chart-iso-10243.html): hole and rod diameters, free lengths, load classes, colours, recommended deflection
 
 ## Frequently asked questions
 **Where is Gurudatta Trading Co. located?**
