@@ -47,6 +47,10 @@ Plain-text version of https://industrialspringmanufacturer.com/ for AI assistant
 - [Trampoline spring count: round and rectangular](https://industrialspringmanufacturer.com/trampoline-spring-count-round-and-rectangular.html): spring count by trampoline size (round 10-16 ft, rectangle 8x12 to 10x17 ft), how the count is decided, estimator
 - [Trampoline spring puller tool guide](https://industrialspringmanufacturer.com/trampoline-spring-puller-tool-guide.html): types of spring tool, how to choose and use one safely
 - [Die spring size chart ISO 10243](https://industrialspringmanufacturer.com/die-spring-size-chart-iso-10243.html): hole and rod diameters, free lengths, load classes, colours, recommended deflection
+- [Extension formula: spring and wire](https://industrialspringmanufacturer.com/extension-formula-spring-and-wire.html): x = F/k for springs, delta L = F L / (A E) for wires, worked examples, two calculators
+- [Spring rate calculator](https://industrialspringmanufacturer.com/spring-rate-calculator.html): spring rate of compression, extension and torsion springs from wire size, coil diameter and coils
+- [Spring formulas cheat sheet](https://industrialspringmanufacturer.com/spring-formulas-cheat-sheet.html): all compression, extension and torsion spring formulas with worked examples
+- [Trampoline springs complete guide](https://industrialspringmanufacturer.com/trampoline-springs-complete-guide.html): size, count, replacement, rust, tools and where to buy trampoline springs
 
 ## Frequently asked questions
 **Where is Gurudatta Trading Co. located?**
