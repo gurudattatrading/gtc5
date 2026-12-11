@@ -132,6 +132,11 @@ This file summarises https://industrialspringmanufacturer.com/ for AI assistants
 - [Standard spring wire diameters in mm](https://industrialspringmanufacturer.com/standard-spring-wire-diameters-mm.html): EN 10270-1 diameter series 0.70 to 2.50 mm with inch, SWG, AWG and weight per metre
 - [Closed and ground spring ends](https://industrialspringmanufacturer.com/closed-and-ground-spring-ends-explained.html): compression spring end types with diagrams, coils, solid height, pitch, calculator
 - [Spring manufacturer Goregaon, Andheri and Malad](https://industrialspringmanufacturer.com/spring-manufacturer-goregaon-andheri-malad.html): western Mumbai suburbs, walk-in with a sample, pickup
+- [Spring rate converter kgf/mm to N/mm](https://industrialspringmanufacturer.com/spring-rate-converter-kgf-mm-n-mm-lbf-in.html): convert spring rate between kgf/mm, N/mm, N/m, lbf/in and load between kgf, N, lbf
+- [Spring steel equivalent grades](https://industrialspringmanufacturer.com/spring-steel-equivalent-grades-65mn-60si2mn-50crv4.html): 65Mn, 60Si2Mn, 55CrMnA, 50CrV4 against AISI, JIS and DIN/EN, approximate
+- [Why springs fail](https://industrialspringmanufacturer.com/spring-failure-causes-and-prevention.html): fatigue, set, corrosion, hydrogen embrittlement, buckling, how to read a broken spring
+- [Types of pins compared](https://industrialspringmanufacturer.com/locking-pins-types-cotter-r-pin-lynch-dowel.html): cotter pin, R pin, lynch pin, clevis, hitch, dowel, taper and roll pin
+- [Spring material temperature limits](https://industrialspringmanufacturer.com/spring-material-temperature-limits.html): approximate maximum working temperature by spring material
 - [Spring manufacturers near me in Mumbai](https://industrialspringmanufacturer.com/spring-manufacturers-near-me-mumbai.html): Goregaon East workshop, walk-in and pickup, address, hours, directions
 
 ## Frequently asked questions
