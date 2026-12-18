@@ -72,6 +72,11 @@ Plain-text version of https://industrialspringmanufacturer.com/ for AI assistant
 - [Why springs fail](https://industrialspringmanufacturer.com/spring-failure-causes-and-prevention.html): fatigue, set, corrosion, hydrogen embrittlement, buckling, how to read a broken spring
 - [Types of pins compared](https://industrialspringmanufacturer.com/locking-pins-types-cotter-r-pin-lynch-dowel.html): cotter pin, R pin, lynch pin, clevis, hitch, dowel, taper and roll pin
 - [Spring material temperature limits](https://industrialspringmanufacturer.com/spring-material-temperature-limits.html): approximate maximum working temperature by spring material
+- [Spring-mass system time period and frequency](https://industrialspringmanufacturer.com/spring-mass-system-time-period-frequency-calculator.html): T = 2 pi sqrt(m/k), frequency, effective mass, lab method, calculator
+- [Spring preload explained](https://industrialspringmanufacturer.com/spring-preload-explained.html): preload formula for compression, extension and torsion springs, calculator
+- [Left-hand vs right-hand wound springs](https://industrialspringmanufacturer.com/left-hand-vs-right-hand-wound-springs.html): how to identify the wind direction and when it matters
+- [Spring material properties table](https://industrialspringmanufacturer.com/spring-material-properties-table-g-e-density.html): modulus of rigidity G, Young's modulus E, density, temperature limit by material
+- [How to make a spring stiffer or softer](https://industrialspringmanufacturer.com/how-to-make-a-spring-stiffer-or-softer.html): effect of wire, coil diameter and coils on spring rate, rate change calculator
 - [Spring manufacturers near me in Mumbai](https://industrialspringmanufacturer.com/spring-manufacturers-near-me-mumbai.html): Goregaon East workshop, walk-in and pickup, address, hours, directions
 
 ## Frequently asked questions
