@@ -71,6 +71,10 @@
   [
    "/how-to-make-a-spring-stiffer-or-softer.html",
    "Spring Rate Change Calculator"
+  ],
+  [
+   "/spring-stress-calculator-safety-factor.html",
+   "Spring Stress &amp; Safety Factor Calculator"
   ]
  ],
  "manufacturers": [
@@ -369,6 +373,18 @@
   [
    "/spring-material-properties-table-g-e-density.html",
    "Spring Material Properties (G, E)"
+  ],
+  [
+   "/how-to-measure-a-trampoline-for-replacement-springs.html",
+   "How to Measure a Trampoline"
+  ],
+  [
+   "/coil-spring-vs-leaf-spring-vs-gas-spring.html",
+   "Coil vs Leaf vs Gas Springs"
+  ],
+  [
+   "/constant-force-spring-vs-clock-spring-vs-power-spring.html",
+   "Constant Force vs Clock Springs"
   ]
  ]
 }
